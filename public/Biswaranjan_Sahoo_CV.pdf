@@ -1,0 +1,115 @@
+%PDF-1.4
+1 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+
+2 0 obj
+<<
+/Type /Pages
+/Kids [3 0 R]
+/Count 1
+>>
+endobj
+
+3 0 obj
+<<
+/Type /Page
+/Parent 2 0 R
+/MediaBox [0 0 612 792]
+/Contents 4 0 R
+/Resources <<
+/Font <<
+/F1 5 0 R
+>>
+>>
+>>
+endobj
+
+4 0 obj
+<<
+/Length 600
+>>
+stream
+BT
+/F1 24 Tf
+50 750 Td
+(Biswaranjan Sahoo) Tj
+0 -30 Td
+/F1 16 Tf
+(MERN Stack Developer) Tj
+0 -40 Td
+/F1 12 Tf
+(Email: sbiswaranjan914@gmail.com) Tj
+0 -20 Td
+(Phone: +91 8480676554) Tj
+0 -20 Td
+(Location: Bhubaneswar, Odisha, India) Tj
+0 -40 Td
+/F1 14 Tf
+(EXPERIENCE) Tj
+0 -25 Td
+/F1 12 Tf
+(Frontend Developer Internship - January 2024 to March 2024) Tj
+0 -15 Td
+(Technologies: HTML5, CSS3, JavaScript, React.js) Tj
+0 -25 Td
+(Backend Developer Internship - April 2024 to June 2024) Tj
+0 -15 Td
+(Technologies: Node.js, MongoDB, Express.js) Tj
+0 -40 Td
+/F1 14 Tf
+(SKILLS) Tj
+0 -25 Td
+/F1 12 Tf
+(Frontend: React.js, JavaScript, HTML5, CSS3, Tailwind CSS) Tj
+0 -15 Td
+(Backend: Node.js, Express.js, MongoDB, REST APIs, Core Java) Tj
+0 -15 Td
+(Tools: Git/GitHub, VS Code, AWS, Terminal, ChatGPT, MS Office) Tj
+0 -40 Td
+/F1 14 Tf
+(PROJECTS) Tj
+0 -25 Td
+/F1 12 Tf
+(E-Commerce MERN Application) Tj
+0 -15 Td
+(Social Media Dashboard) Tj
+0 -15 Td
+(Task Management System) Tj
+0 -15 Td
+(Restaurant Management System) Tj
+0 -15 Td
+(Blog Platform) Tj
+0 -15 Td
+(Real-time Chat Application) Tj
+ET
+endstream
+endobj
+
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+>>
+endobj
+
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000274 00000 n 
+0000000926 00000 n 
+trailer
+<<
+/Size 6
+/Root 1 0 R
+>>
+startxref
+995
+%%EOF
